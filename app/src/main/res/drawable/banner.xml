@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Banner 16:9 que muestra el launcher de Android TV -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:fillColor="#0E1116" android:pathData="M0,0h320v180h-320z" />
+    <path android:fillColor="#1A1F27" android:pathData="M20,30h130v120h-130z" />
+    <path android:fillColor="#2F9BFF" android:pathData="M40,68h56a6,6 0,0 1,6 6v32a6,6 0,0 1,-6 6h-56a6,6 0,0 1,-6 -6v-32a6,6 0,0 1,6 -6z" />
+    <path android:fillColor="#2F9BFF" android:pathData="M106,80l24,-12v44l-24,-12z" />
+    <path android:fillColor="#FF3B30" android:pathData="M54,90m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <!-- Cuadrícula decorativa de 4 cámaras -->
+    <path android:fillColor="#2A313C" android:pathData="M170,40h60v45h-60z" />
+    <path android:fillColor="#2A313C" android:pathData="M240,40h60v45h-60z" />
+    <path android:fillColor="#2A313C" android:pathData="M170,95h60v45h-60z" />
+    <path android:fillColor="#2A313C" android:pathData="M240,95h60v45h-60z" />
+    <path android:fillColor="#FF3B30" android:pathData="M180,50m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

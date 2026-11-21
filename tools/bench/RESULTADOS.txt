@@ -1,0 +1,105 @@
+# Resultado del banco de pruebas (2026-11-20, versión 2.1, Linux x86_64, ffmpeg 6.1.1, OpenJDK 21, Kotlin 2.0.21)
+# Servidor RTSP de prueba en 127.0.0.1 alimentado por ffmpeg; pistas marcadas a=sendonly como en cámaras reales.
+# NO son cámaras reales: ver docs/PRUEBAS.md.
+
+===== RESUMEN =====
+PASA  ffmpeg genera los 4 flujos de prueba
+PASA  ffprobe (cliente independiente) lee el servidor de prueba con Digest  — [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced     Last message repeated 1 times [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] non-existing PPS 0 referenced [h264 @ 0x562cec1acd80] decode_slice_header error [h264 @ 0x562cec1acd80] no frame! h264 pcm_alaw
+PASA  [yoosee] estado GRABANDO alcanzado  — Detenido
+PASA  [yoosee] se crearon ≥3 segmentos  — 3 archivos: 20261120_214907.mkv, 20261120_214917.mkv, 20261120_214927.mkv
+PASA  [yoosee] 20261120_214907.mkv se decodifica sin errores
+PASA  [yoosee] 20261120_214907.mkv tiene vídeo  — h264
+PASA  [yoosee] 20261120_214907.mkv tiene audio  — pcm_s16le
+PASA  [yoosee] 20261120_214907.mkv audio cubre el vídeo (±0.6 s)  — audio=9.98s vídeo=10.00s
+PASA  [yoosee] 20261120_214907.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [yoosee] 20261120_214917.mkv se decodifica sin errores
+PASA  [yoosee] 20261120_214917.mkv tiene vídeo  — h264
+PASA  [yoosee] 20261120_214917.mkv tiene audio  — pcm_s16le
+PASA  [yoosee] 20261120_214917.mkv audio cubre el vídeo (±0.6 s)  — audio=10.01s vídeo=10.00s
+PASA  [yoosee] 20261120_214917.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [yoosee] 20261120_214927.mkv se decodifica sin errores
+PASA  [yoosee] 20261120_214927.mkv tiene vídeo  — h264
+PASA  [yoosee] 20261120_214927.mkv tiene audio  — pcm_s16le
+PASA  [yoosee] 20261120_214927.mkv audio cubre el vídeo (±0.6 s)  — audio=6.87s vídeo=6.93s
+PASA  [yoosee] 20261120_214927.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [yoosee] sin pérdida de audio entre segmentos  — audio total=26.86s vídeo total=26.93s
+PASA  [yoosee] estado de audio informado = RECORDING  — con audio (G.711 A-law 8 kHz)
+PASA  [aac] estado GRABANDO alcanzado  — Detenido
+PASA  [aac] se crearon ≥3 segmentos  — 3 archivos: 20261120_214909.mkv, 20261120_214917.mkv, 20261120_214927.mkv
+PASA  [aac] 20261120_214909.mkv se decodifica sin errores
+PASA  [aac] 20261120_214909.mkv tiene vídeo  — h264
+PASA  [aac] 20261120_214909.mkv tiene audio  — aac
+PASA  [aac] 20261120_214909.mkv audio cubre el vídeo (±0.6 s)  — audio=8.00s vídeo=8.00s
+PASA  [aac] 20261120_214909.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [aac] 20261120_214917.mkv se decodifica sin errores
+PASA  [aac] 20261120_214917.mkv tiene vídeo  — h264
+PASA  [aac] 20261120_214917.mkv tiene audio  — aac
+PASA  [aac] 20261120_214917.mkv audio cubre el vídeo (±0.6 s)  — audio=9.98s vídeo=10.00s
+PASA  [aac] 20261120_214917.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [aac] 20261120_214927.mkv se decodifica sin errores
+PASA  [aac] 20261120_214927.mkv tiene vídeo  — h264
+PASA  [aac] 20261120_214927.mkv tiene audio  — aac
+PASA  [aac] 20261120_214927.mkv audio cubre el vídeo (±0.6 s)  — audio=6.72s vídeo=6.93s
+PASA  [aac] 20261120_214927.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [aac] sin pérdida de audio entre segmentos  — audio total=24.70s vídeo total=24.93s
+PASA  [aac] estado de audio informado = RECORDING  — con audio (AAC)
+PASA  [hevc] estado GRABANDO alcanzado  — Detenido
+PASA  [hevc] se crearon ≥3 segmentos  — 3 archivos: 20261120_214908.mkv, 20261120_214918.mkv, 20261120_214926.mkv
+PASA  [hevc] 20261120_214908.mkv se decodifica sin errores
+PASA  [hevc] 20261120_214908.mkv tiene vídeo  — hevc
+PASA  [hevc] 20261120_214908.mkv tiene audio  — pcm_s16le
+PASA  [hevc] 20261120_214908.mkv audio cubre el vídeo (±0.6 s)  — audio=10.01s vídeo=9.93s
+PASA  [hevc] 20261120_214908.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [hevc] 20261120_214918.mkv se decodifica sin errores
+PASA  [hevc] 20261120_214918.mkv tiene vídeo  — hevc
+PASA  [hevc] 20261120_214918.mkv tiene audio  — pcm_s16le
+PASA  [hevc] 20261120_214918.mkv audio cubre el vídeo (±0.6 s)  — audio=8.00s vídeo=7.93s
+PASA  [hevc] 20261120_214918.mkv tono de 440 Hz intacto  — 439.9 Hz
+PASA  [hevc] 20261120_214926.mkv se decodifica sin errores
+PASA  [hevc] 20261120_214926.mkv tiene vídeo  — hevc
+PASA  [hevc] 20261120_214926.mkv tiene audio  — pcm_s16le
+PASA  [hevc] 20261120_214926.mkv audio cubre el vídeo (±0.6 s)  — audio=8.13s vídeo=8.20s
+PASA  [hevc] 20261120_214926.mkv tono de 440 Hz intacto  — 440.0 Hz
+PASA  [hevc] sin pérdida de audio entre segmentos  — audio total=26.13s vídeo total=26.07s
+PASA  [hevc] estado de audio informado = RECORDING  — con audio (G.711 µ-law 8 kHz)
+PASA  [mudo] estado GRABANDO alcanzado  — Detenido
+PASA  [mudo] se crearon ≥3 segmentos  — 3 archivos: 20261120_214909.mkv, 20261120_214917.mkv, 20261120_214925.mkv
+PASA  [mudo] 20261120_214909.mkv se decodifica sin errores
+PASA  [mudo] 20261120_214909.mkv tiene vídeo  — h264
+PASA  [mudo] 20261120_214909.mkv sin pista de audio (la cámara no envía)
+PASA  [mudo] 20261120_214917.mkv se decodifica sin errores
+PASA  [mudo] 20261120_214917.mkv tiene vídeo  — h264
+PASA  [mudo] 20261120_214917.mkv sin pista de audio (la cámara no envía)
+PASA  [mudo] 20261120_214925.mkv se decodifica sin errores
+PASA  [mudo] 20261120_214925.mkv tiene vídeo  — h264
+PASA  [mudo] 20261120_214925.mkv sin pista de audio (la cámara no envía)
+PASA  [mudo] estado de audio informado = NO_AUDIO  — la cámara no envía audio
+PASA  [aislamiento] la cámara inexistente no bloqueó a las demás  — Conexión rechazada en 10.255.255.1:8554
+PASA  [aislamiento] puerto cerrado informado como error de red  — Conexión rechazada en 127.0.0.1:9
+PASA  [udp] grabación por UDP  — 9.1s
+PASA  [auth] contraseña incorrecta → AUTH_ERROR (sin reintentos agresivos)  — Detenido
+PASA  [ruta] ruta incorrecta informada como 404  — Detenido
+PASA  [reconexión] graba antes del corte
+PASA  [reconexión] detecta la caída  — La cámara cerró la conexión
+PASA  [reconexión] vuelve a GRABANDO sola  — Grabando
+PASA  [reconexión] archivo antes y después del corte  — 20261120_214951.mkv, 20261120_215005.mkv
+PASA  [reconexión] el archivo nuevo tiene audio
+PASA  [apagón] archivo sin cerrar sigue siendo reproducible  — 4.0s de vídeo
+PASA  [descubrir] sondeo RTSP identifica el servicio sin enviar contraseña  — server=BenchCam/1.0 realm=Bench pideClave=true
+PASA  [descubrir] escaneo TCP encuentra el equipo RTSP y lo marca como cámara  — [127.0.0.1:[8554]]
+PASA  [descubrir] equipos sin puertos abiertos no aparecen
+PASA  [onvif] WS-Discovery: analiza ProbeMatch (uuid, XAddrs, nombre, hardware)  — urn:uuid:cafe0000-1111-2222-3333-444455556666 IPCAM Yoosee GW-IPC [http://127.0.0.1:18080/onvif/device_service]
+PASA  [onvif] GetDeviceInformation con PasswordDigest  — Bench Cam BC-100 fw 1.2.3
+PASA  [onvif] GetProfiles + GetStreamUri → URLs RTSP (principal primero)  — main 1920x1080 rtsp://127.0.0.1:8554/onvif1?a=1&b=2, sub 640x360 rtsp://127.0.0.1:8554/onvif2?a=1&b=2
+PASA  [onvif] contraseña incorrecta → error de autenticación  — ONVIF: usuario o contraseña incorrectos
+PASA  [relocalizar] encuentra la cámara en su nueva IP usando sus credenciales (Digest)  — RTSP [127.0.0.1]
+PASA  [relocalizar] no toma la IP de otra cámara ya configurada  — no encontrada
+PASA  [relocalizar] dos cámaras idénticas → no cambia nada (ambigua)  — ambigua [127.0.0.1, 127.0.0.2]
+PASA  [hablar] cámara que anuncia backchannel → compatible  — Compatible (ONVIF backchannel PCMU)
+PASA  [hablar] cámara sin backchannel → 'no compatible'  — La cámara no admite ONVIF backchannel
+PASA  [hablar] la cámara recibe 2 s de voz (tono 1 kHz decodificado por ffmpeg)  — 2.00s 999.8 Hz
+PASA  [g711] codificador µ-law idéntico a ffmpeg en las 65536 muestras  — 0 diferencias
+PASA  [g711] decodificador µ-law idéntico a ffmpeg  — 0 diferencias
+PASA  [g711] codificador A-law idéntico a ffmpeg en las 65536 muestras  — 0 diferencias
+PASA  [g711] decodificador A-law idéntico a ffmpeg  — 0 diferencias
+TODAS LAS PRUEBAS PASARON
